@@ -2,7 +2,9 @@
 
 Writes one short story (at most 1000 characters) to /output/entry.txt.
 The story is in Indonesian: a boy who paints over the cracks in his
-bedroom wall discovers the wall is painting back.
+bedroom wall discovers the wall is painting back -- and the final image
+turns the painting around: his lost mother is shown painting a crack on
+her own wall, with a small boy who looks like him inside it.
 """
 
 import os
@@ -19,10 +21,14 @@ STORY = (
     "dan mengecat di bawahnya sebuah tangan kecil yang menggenggam tangan "
     "perempuan itu.\n"
     "\n"
-    "Esok pagi, retakan itu membentuk satu gambar terakhir: tangan kecil itu, kini "
-    "besar, sedang menggenggam payung kuning itu sendiri.\n"
+    "Esok pagi, retakan itu membentuk satu gambar terakhir. Bukan tangan kecil itu. "
+    "Perempuan itu sedang mengecat retakan di dindingnya sendiri, dan di dalam "
+    "retakan itu, seorang anak kecil yang mirip Raka sedang mengecat retakan di "
+    "dindingnya.\n"
     "\n"
-    "Raka tersenyum. Ia tidak lagi mengecat retakan itu."
+    "Raka menatap gambar itu lama. Lalu ia mencelupkan kuasnya dan mengecat sebuah "
+    "pintu kecil di samping perempuan itu. Ia meletakkan kuasnya di lantai, duduk "
+    "di depan pintu itu, dan menunggu.\n"
 )
 
 
